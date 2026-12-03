@@ -6,7 +6,7 @@ compararlos y decidir, pieza por pieza, si conviene **comprar hoy o esperar**.
 Nació como proyecto para aprender R con un problema real: en 2026 la memoria RAM sube y baja miles de pesos
 de una semana a otra, y comprar en el momento correcto sí ahorra dinero.
 
-![Evolución de precios por componente y tienda](docs/grafica_ejemplo.png)
+![Evolución de precios por componente y tienda](rastreador_precios/docs/grafica_ejemplo.png)
 
 > El repositorio incluye `datos/precios_ejemplo.csv` con datos **ficticios** para que el análisis corra al clonarlo.
 > Tus precios reales van en `datos/precios.csv`, que no se sube a GitHub; si existe, se usa en lugar del ejemplo.
