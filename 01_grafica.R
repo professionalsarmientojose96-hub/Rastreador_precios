@@ -41,7 +41,11 @@ grafica <- ggplot(precios, aes(x = fecha, y = precio, color = tienda)) +
   scale_x_date(date_labels = "%d %b", date_breaks = "2 weeks") +
   labs(
     title    = "Precio de los componentes de la PC",
-    subtitle = "Datos de ejemplo: reemplázalos con tus registros",
+    subtitle = if (archivo_precios == "datos/precios_ejemplo.csv") {
+      "Datos de ejemplo: reemplázalos con tus registros"
+    } else {
+      "Precios registrados"
+    },
     x        = NULL,
     y        = "Precio (MXN)",
     color    = "Tienda"

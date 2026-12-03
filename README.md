@@ -25,7 +25,7 @@ Ejemplo de salida del módulo de señales:
 ```
   componente                actual promedio minimo vs_promedio vs_minimo senal
 1 CPU Ryzen 7 9800X3D         8910     8800   8690         1.2       2.5 Esperar
-2 GPU RTX 5060 Ti 16GB       12640    12960  12580        -2.5       0.5 Buen momento
+2 GPU RTX 5060 Ti 16GB       12640    12960  12580        -2.5       0.5 Buen Momento
 3 RAM DDR5 32GB (2x16) 6000   8520     7720   6720        10.4      26.8 Esperar
 4 SSD NVMe 1TB Gen4           2590     2442   2330         6.1      11.2 Esperar
 ```
@@ -97,12 +97,13 @@ precios, porque siempre compararías en la más barata. Se evalúan en este orde
 
 | Señal | Condición |
 |---|---|
+| **Sin Historial Suficiente** | Hay menos de 4 días con precio registrado (no hay historia para comparar) |
 | **Comprar** | El precio de hoy está 5% o más abajo del promedio histórico |
-| **Buen momento** | Está a 2% o menos de su mínimo histórico |
+| **Buen Momento** | Está a 2% o menos de su mínimo histórico |
 | **Esperar** | Está arriba del promedio |
 | **Neutral** | Cualquier otro caso |
 
-Los porcentajes son un punto de partida; ajústalos en `04_senales_compra.R` según tus datos.
+Los porcentajes y el mínimo de días (`minimo_dias_para_senal`) son un punto de partida; ajústalos en `04_senales_compra.R` según tus datos.
 
 ## Formato de los datos
 
