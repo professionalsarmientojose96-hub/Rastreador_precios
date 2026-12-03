@@ -1,0 +1,31 @@
+# Archivos de sesión de R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Gráficas que R genera al correr scripts desde la terminal
+Rplots.pdf
+
+# Salidas generadas (se recrean al correr el análisis).
+# Se conserva la carpeta vacía con .gitkeep porque ggsave() no la crea.
+salidas/*
+!salidas/.gitkeep
+
+# Precios reales: son solo para uso personal y no se publican
+# (en el repositorio va datos/precios_ejemplo.csv, con datos ficticios)
+datos/precios.csv
+
+# Captura con Python: entorno virtual, logs y caché
+captura/.venv/
+captura/logs/
+__pycache__/
+
+# Prácticas de aprendizaje (no forman parte del proyecto)
+ejercicios/
+
+# Notas personales para subir el proyecto
+instrucciones.txt
+
+# Configuración local del editor
+.vscode/
+.positron/
